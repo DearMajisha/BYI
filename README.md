@@ -6,7 +6,7 @@ WIP
 
 <br>
 
-<img src="imagen principal" width="20%">
+<img src="https://wilardo.crd.co/assets/images/gallery18/392b2458.gif?v=50fe032a" width="50%">
 
 <br>
 

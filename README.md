@@ -6,7 +6,7 @@ WIP
 
 <br>
 
-<img src="https://files.catbox.moe/pfede2.gif" width="50%">
+<img src="https://files.catbox.moe/pfede2.gif" width="20%">
 
 <br>
 

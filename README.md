@@ -32,4 +32,4 @@ txt
 <br>
 
 <div align="center">
-<img src="https://i.postimg.cc/wjt0B7fc/IMG-1082.png" height="100
+<img src="imagen abajo" width="50%">

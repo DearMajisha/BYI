@@ -26,10 +26,17 @@ WIP
 <br>
 
 <div align="center">
-  
-txt
+
+soy alguien que se toma muy enserio su espacio personal; si te acercas y me hablas/bromeas como si me conocieras de toda la vida, claramente me voy a sacar de onda y me sentiré hostigado. por favor interactúa con precaucion.
+
+<br>
+
+evita usar el sarcasmo y la ironía conmigo, especialmente cuando la broma es seca, suelo tomármelo muy enserio y me hace sentir mal.
+
+
+yo no hago amigos para solo un rato, por lo que si me dejas de hablar hare lo mismo y simplemente desapareceras de mi lista
 
 <br>
 
 <div align="center">
-<img src="imagen abajo" width="50%">
+<img src="https://i.postimg.cc/15ky4Y6x/9.png" width="50%">

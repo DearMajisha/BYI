@@ -6,7 +6,7 @@ WIP
 
 <br>
 
-<img src="https://files.catbox.moe/pfede2.gif" width="20%">
+<img src="imagen principal" width="20%">
 
 <br>
 
@@ -19,7 +19,7 @@ WIP
 <br>
 
 <div align="center">
-<img src="https://drive.usercontent.google.com/download?id=1oQbHuduEkgiqih9arYRtRlzo4jZvKscP&export=download&authuser=0&confirm=t&uuid=1bf30248-1f53-4dc5-a69e-e5452e00ece3&at=AHZVoIMkDtHjaKGShaZVvhPvfXVk:1796866773431" height="100">
+<img src="https://drive.usercontent.google.com/download?id=1oQbHuduEkgiqih9arYRtRlzo4jZvKscP&export=download&authuser=0&confirm=t&uuid=1bf30248-1f53-4dc5-a69e-e5452e00ece3&at=AHZVoIMkDtHjaKGShaZVvhPvfXVk:1796866773431" height="50">
 
 <br>
 

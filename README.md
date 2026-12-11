@@ -39,7 +39,7 @@ ten cuidado con mi espacio personal; si te acercas y me hablas como si me conoci
 si tienes intenciones de conocerme, hazlo, carezco de iniciativa social por mi ansiedad pero aprecio que se tomen el tiempo de conocerme
 > por cierto, carezco de amigos así que no te sorprendas si te los presento de primeras o empiezo a compartirte todo de mi, es lo que usualmente hago.
 
-yo no hago amigos para solo un rato, por lo que si me dejas de hablar hare lo mismo y simplemente desaparecerás de mi lista. me tomo muy enserio mis vinculos.
+yo no hago amigos para solo un rato, por lo que si me dejas de hablar en poco tiempo hare lo mismo y simplemente desaparecerás de mi lista. me tomo muy enserio mis vinculos.
 
 <br>
 

@@ -44,4 +44,4 @@ yo no hago amigos para solo un rato, por lo que si me dejas de hablar hare lo mi
 <br>
 
 <div align="center">
-<img src="https://i.postimg.cc/15ky4Y6x/9.png" width="50%">
+<img src="https://i.postimg.cc/15ky4Y6x/9.png" width="100%">

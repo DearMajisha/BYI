@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<sub> 🍥 </sub>
+<sub> — </sub>
 
 **IWC !!** soy alguien asocial, inmaduro y un tanto emocional.
 

@@ -26,23 +26,20 @@
 
 <div align="center">
 
-soy alguien que se toma muy enserio su espacio personal; si te acercas y me hablas/bromeas como si me conocieras de toda la vida, claramente me voy a sacar de onda y me sentiré hostigado. por favor interactúa con precaucion.
+<sub> 🍥 </sub>
 
-<sub>・・・・・</sub>
+**IWC !!** soy alguien asocial, inmaduro y un tanto emocional.
 
-evita usar el sarcasmo y la ironía conmigo, especialmente cuando la broma es seca, suelo tomármelo muy enserio y me hace sentir mal.
+evita el sarcasmo e ironía conmigo, suelo tomármelo muy enserio.
 
-<sub>・・・・・</sub>
+mi humor es pesado naturalmente, no pienso cambiar mi personalidad por caerte bien. pero si deseas charlar con naturalidad claro que puedo hacerlo.
 
-tengo un humor muy pesado entre mis amistades de confianza. no pienso cambiar mi personalidad con tal de agradarle a alguien pero si puedo bajar la intensidad de mis chistes dependiendo el momento.
+ten cuidado con mi espacio personal; si te acercas y me hablas como si me conocieras de toda la vida claramente me voy a sacar de onda y me sentiré hostigado.
 
-<sub>・・・・・</sub>
+si tienes intenciones de conocerme, hazlo, carezco de iniciativa social por mi ansiedad pero aprecio que se tomen el tiempo de conocerme
+> por cierto, carezco de amigos así que no te sorprendas si te los presento de primeras o empiezo a compartirte todo de mi, es lo que usualmente hago.
 
-soy alguien muy asocial, me cuesta mucho acercarme a la gente por criterio propio. pero si te interesa hablarme siempre puedes empezar
-
-<sub>・・・・・</sub>
-
-yo no hago amigos para solo un rato, por lo que si me dejas de hablar hare lo mismo y simplemente desapareceras de mi lista
+yo no hago amigos para solo un rato, por lo que si me dejas de hablar hare lo mismo y simplemente desaparecerás de mi lista. me tomo muy enserio mis vinculos.
 
 <br>
 

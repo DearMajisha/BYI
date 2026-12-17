@@ -36,7 +36,7 @@ mi humor es pesado naturalmente, no pienso cambiar mi personalidad por caerte bi
 
 ten cuidado con mi espacio personal; si te acercas y me hablas como si me conocieras de toda la vida claramente me voy a sacar de onda y me sentiré hostigado. suelo reaccionar mal cuando me siento asi.
 
-si tienes intenciones de socializar conmigo, hazlo, carezco de iniciativa social por mi ansiedad social pero aprecio que se tomen el tiempo de conocerme
+si tienes intenciones de socializar conmigo, hazlo, carezco de iniciativa por mi ansiedad social pero aprecio que se tomen el tiempo de conocerme
 > por cierto, carezco de amigos así que no te sorprendas si te los presento de primeras o empiezo a mostrarte todo de mi, es lo que usualmente hago ya que me gusta que mi circulo social sepa de mi actividad constantemente.
 
 yo no hago amigos para solo un rato, por lo que si me dejas de hablar en poco tiempo hare lo mismo y simplemente desaparecerás de mi lista. me tomo muy enserio mis vinculos.

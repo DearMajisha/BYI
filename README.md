@@ -34,10 +34,10 @@ evita el sarcasmo e ironía conmigo, suelo tomármelo muy enserio.
 
 mi humor es pesado naturalmente, no pienso cambiar mi personalidad por caerte bien. pero si deseas charlar con naturalidad claro que puedo hacerlo.
 
-ten cuidado con mi espacio personal; si te acercas y me hablas como si me conocieras de toda la vida claramente me voy a sacar de onda y me sentiré hostigado.
+ten cuidado con mi espacio personal; si te acercas y me hablas como si me conocieras de toda la vida claramente me voy a sacar de onda y me sentiré hostigado. suelo reaccionar mal cuando me siento así y te sugiero a toda costa evitar actuar así.
 
-si tienes intenciones de conocerme, hazlo, carezco de iniciativa social por mi ansiedad pero aprecio que se tomen el tiempo de conocerme
-> por cierto, carezco de amigos así que no te sorprendas si te los presento de primeras o empiezo a compartirte todo de mi, es lo que usualmente hago.
+si tienes intenciones de socializar conmigo, hazlo, carezco de iniciativa social por mi ansiedad pero aprecio que se tomen el tiempo de conocerme
+> por cierto, carezco de amigos así que no te sorprendas si te los presento de primeras o empiezo a muestro todo de mi, es lo que usualmente hago porque soy alguien que para compartiendo sus hiperfijaciones a su circulo social.
 
 yo no hago amigos para solo un rato, por lo que si me dejas de hablar en poco tiempo hare lo mismo y simplemente desaparecerás de mi lista. me tomo muy enserio mis vinculos.
 
